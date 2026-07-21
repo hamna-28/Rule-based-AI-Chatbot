@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "2026-07-20 01:40:19",
+    "user": "Hello",
+    "bot": "Processing...",
+    "intent": "unknown"
+  },
+  {
+    "timestamp": "2026-07-20 01:40:19",
+    "user": "Hello",
+    "bot": "Greetings! How are you doing? \ud83e\udd17",
+    "intent": "greeting"
+  },
+  {
+    "timestamp": "2026-07-20 03:41:06",
+    "user": "Hello",
+    "bot": "Processing...",
+    "intent": "unknown"
+  },
+  {
+    "timestamp": "2026-07-20 03:41:06",
+    "user": "Hello",
+    "bot": "Hey! Great to see you! \ud83d\udc4b Would you like to know more?",
+    "intent": "greeting"
+  },
+  {
+    "timestamp": "2026-07-20 03:44:44",
+    "user": "Hello",
+    "bot": "Processing...",
+    "intent": "unknown"
+  },
+  {
+    "timestamp": "2026-07-20 03:44:44",
+    "user": "Hello",
+    "bot": "Hello! How can I help you today? \ud83d\ude0a Feel free to ask more questions!",
+    "intent": "greeting"
+  },
+  {
+    "timestamp": "2026-07-20 03:45:26",
+    "user": "Hello",
+    "bot": "Processing...",
+    "intent": "unknown"
+  },
+  {
+    "timestamp": "2026-07-20 03:45:26",
+    "user": "Hello",
+    "bot": "Greetings! How are you doing? \ud83e\udd17 Is there anything else I can help with?",
+    "intent": "greeting"
+  }
+]
